@@ -1,5 +1,12 @@
 # Histórico
 
+## 2026-12-07
+- Adicionado /exercise-reset-state-audit (ID 2307), atalho informal no método P.O.L.I.C.I.A. para diagnosticar reinício de exercícios e isolamento entre tentativas.
+- Total: 2.307 registros. Os 2.306 anteriores e todo o HTML fora da inserção foram preservados; nenhuma mudança em interface, IDs existentes ou chaves de armazenamento.
+- Fonte: elaboração editorial. Não é comando nativo nem alegação de recurso de fornecedor; não há funcionalidade externa nova a verificar.
+- Validados: sintaxe JavaScript, esquema e tipos, unicidade de IDs e comandos, igualdade integral dos registros anteriores, funções reais de busca/filtros e exportação JSON/CSV/Markdown com captura da saída, seleção de favoritos existentes. Sem teste visual em navegador.
+- Cache da PWA atualizado de v11 para v12.
+
 ## 2026-11-16
 - Adicionados 3 atalhos informais no método P.O.L.I.C.I.A.: /format-conversion-fidelity-audit (ID 2304), /assessment-package-separation (ID 2305) e /revoked-source-successor-trace (ID 2306).
 - Total: 2.306 registros. Os 2.303 anteriores, IDs, categorias, interface e chaves de favoritos foram preservados integralmente.
